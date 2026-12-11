@@ -42,7 +42,7 @@ print(f"Total sales: ৳{total_sales:,}")
 print(f"Total delivery: ৳{total_delivery:,}")
 print(f"Total collected: ৳{total_sales + total_delivery:,}")
 
-# 3. Sales by product
+# 3. Sales by product 
 product_sales = {}
 for order in orders:
     for item in order["items"]:
