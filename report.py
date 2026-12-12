@@ -73,7 +73,6 @@ customer_spend = {}
 for order in orders:
     name = order["customer"]
     customer_spend[name] = customer_spend.get(name, 0) + shop_utils.order_total(order)
-
 best_customer = max(customer_spend, key=customer_spend.get)
 print(f"\nBest customer: {best_customer} (৳{customer_spend[best_customer]:,})")
 
